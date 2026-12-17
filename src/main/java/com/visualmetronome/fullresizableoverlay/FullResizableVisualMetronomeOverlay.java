@@ -58,7 +58,7 @@ public abstract class FullResizableVisualMetronomeOverlay extends Overlay
             setPreferredSize(preferredSize);
         }
 
-        if (isVisible())
+        if (isVisible() && !(config.hideWithInventoryTab() && plugin.isSidePanelClosed()))
         {
             if (showBackgroundColor())
             {
