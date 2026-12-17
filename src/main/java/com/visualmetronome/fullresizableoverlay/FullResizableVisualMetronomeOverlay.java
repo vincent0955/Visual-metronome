@@ -58,7 +58,10 @@ public abstract class FullResizableVisualMetronomeOverlay extends Overlay
             setPreferredSize(preferredSize);
         }
 
-        if (isVisible() && !(config.hideWithInventoryTab() && plugin.isSidePanelClosed()))
+        // Hide the metronome whenever the setting is enabled, and if the side panel is closed or a cutscene is active.
+        final boolean hiddenWithInventory = config.hideWithInventoryTab() && (plugin.isSidePanelClosed() || plugin.isCutsceneActive());
+
+        if (isVisible() && !hiddenWithInventory)
         {
             if (showBackgroundColor())
             {

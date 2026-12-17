@@ -4,6 +4,7 @@ import com.google.inject.Provides;
 import net.runelite.api.Client;
 import net.runelite.api.events.GameTick;
 import net.runelite.api.gameval.VarClientID;
+import net.runelite.api.gameval.VarbitID;
 import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
 import net.runelite.client.events.ConfigChanged;
@@ -94,7 +95,9 @@ public class VisualMetronomePlugin extends Plugin implements KeyListener
     public int getTickCounter2() { return tickCounter2; }
     public int getTickCounter3() { return tickCounter3; }
     public Color getCurrentColor() { return currentColor; }
+
     public boolean isSidePanelClosed() { return client.getVarcIntValue(VarClientID.TOPLEVEL_PANEL) == -1; }
+    public boolean isCutsceneActive() { return client.getVarbitValue(VarbitID.CUTSCENE_STATUS) == 1; }
 
     @Provides
     VisualMetronomeConfig provideConfig(ConfigManager configManager)
