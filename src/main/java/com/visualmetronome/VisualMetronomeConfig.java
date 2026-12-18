@@ -484,19 +484,7 @@ public interface VisualMetronomeConfig extends Config
 	}
 
 	@ConfigItem(
-			position = 4,
-			keyName = "hideWithInventoryTab",
-			name = "Hide Metronome with Inventory Tab",
-			description = "Only show the metronome box while an inventory tab is open",
-			section = HotkeySettings
-	)
-	default boolean hideWithInventoryTab()
-	{
-		return false;
-	}
-
-	@ConfigItem(
-		position = 5,
+		position = 4,
 		keyName = "increaseTickCountHotkey",
 		name = "Increase Tick Count Hotkey",
 		description = "Hotkey to increase the Tick Count setting by 1",
@@ -508,7 +496,7 @@ public interface VisualMetronomeConfig extends Config
 	}
 
 	@ConfigItem(
-		position = 6,
+		position = 5,
 		keyName = "decreaseTickCountHotkey",
 		name = "Decrease Tick Count Hotkey",
 		description = "Hotkey to decrease the Tick Count setting by 1",
@@ -756,5 +744,13 @@ public interface VisualMetronomeConfig extends Config
 		return 0;
 	}
 
+	@ConfigItem(
+			position = 14,
+			keyName = "hideWithInventoryTab",
+			name = "Hide Metronome with Inventory Tab",
+			description = "Only show the metronome box while an inventory tab is open",
+			section = additionalOverheadSettings
+	)
+	default boolean hideWithInventoryTab() { return false; }
 }
 
