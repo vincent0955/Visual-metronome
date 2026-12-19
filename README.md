@@ -127,6 +127,8 @@ Tick Counts will be sync'd to the target player
 - **V1.5.5** *(Thanks [Lyelt](https://github.com/Lyelt))*
   - Added hotkey to show/hide all metronome overlays
   - Added hotkeys to increase/decrease Tick Count
+- **V1.5.6** *(Thanks [stickman505](https://github.com/stickman505))*
+  - Added option to hide the metronome box when the inventory is closed
 
 # Feedback & Contributing
 I'm open to all feedback on bugs or features you want to see in this plugin. Give feedback here on this github page or message me on discord, vincent58. 
