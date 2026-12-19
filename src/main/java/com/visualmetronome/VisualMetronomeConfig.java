@@ -744,5 +744,13 @@ public interface VisualMetronomeConfig extends Config
 		return 0;
 	}
 
+	@ConfigItem(
+			position = 14,
+			keyName = "hideWithInventoryTab",
+			name = "Hide Metronome with Inventory Tab",
+			description = "Only show the metronome box while an inventory tab is open",
+			section = additionalOverheadSettings
+	)
+	default boolean hideWithInventoryTab() { return false; }
 }
 
